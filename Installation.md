@@ -1,14 +1,14 @@
 ## Downloading the project template 
 Download via a Git GUI (_[GitHub for Mac](https://mac.github.com), [GitHub for Windows](https://windows.github.com)_) or via command line with:
 ```sh
-git clone git@github.com:spacedawwwg/labsite-boilerplate.git
+git clone git@github.com:spacedawwwg/labsite.git
 ```
 
 ## Installing dependencies
 ### Node packages
 Once you have the project downloaded, change to the directory:
 ```sh
-cd labsite-boilerplate
+cd labsite
 ```
 and install all Node packages:
 ```sh
