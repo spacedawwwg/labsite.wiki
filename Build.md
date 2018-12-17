@@ -1,5 +1,5 @@
 ## Default
-- Run `gulp serve` (which will build development code only)
+- Run `gulp build` (which will build development code only)
 
 ## Build Production Ready Code
 - Run `gulp production` (which will build production code only)
